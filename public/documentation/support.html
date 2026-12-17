@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Support | Orvex Documentation</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="assets/js/shell.js"></script>
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-page="support">
+    <template id="content">
+      <div class="doc-page-head">
+        <p class="eyebrow">Help</p>
+        <h1>Support</h1>
+        <p class="lead">Use this checklist to help support requests receive a clear and efficient response.</p>
+      </div>
+
+      <section class="doc-section" aria-labelledby="before-support">
+        <h2 id="before-support">Before requesting support</h2>
+        <p>A few quick checks can help narrow down the cause before you contact support.</p>
+        <div class="doc-grid doc-grid--three support-benefits">
+          <article class="doc-panel">
+            <i class="ri-check-line" aria-hidden="true"></i>
+            <h3>Confirm the issue</h3>
+            <p>When possible, check the issue on an unmodified copy of the template.</p>
+          </article>
+          <article class="doc-panel">
+            <i class="ri-terminal-box-line" aria-hidden="true"></i>
+            <h3>Run the project checks</h3>
+            <p>Run the documented install and build commands, and note any errors.</p>
+          </article>
+          <article class="doc-panel">
+            <i class="ri-bug-line" aria-hidden="true"></i>
+            <h3>Check browser output</h3>
+            <p>Review the browser console and copy any relevant error details.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="included">
+        <h2 id="included">What support includes</h2>
+        <div class="doc-grid doc-grid--three support-benefits">
+          <article class="doc-panel">
+            <i class="ri-bug-line" aria-hidden="true"></i>
+            <h3>Template defects</h3>
+            <p>Help identifying reproducible issues in the supplied template.</p>
+          </article>
+          <article class="doc-panel">
+            <i class="ri-settings-3-line" aria-hidden="true"></i>
+            <h3>Setup guidance</h3>
+            <p>Clarification on documented installation steps and included features.</p>
+          </article>
+          <article class="doc-panel">
+            <i class="ri-book-open-line" aria-hidden="true"></i>
+            <h3>Usage direction</h3>
+            <p>Guidance for working with existing template patterns.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="not-included">
+        <h2 id="not-included">What support does not include</h2>
+        <div class="doc-callout support-limits">
+          <i class="ri-information-line" aria-hidden="true"></i>
+          <div>
+            <strong>Separate services</strong>
+            <p>Custom application development, hosting configuration, third-party service changes, and extensive design customization are normally handled as separate services.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="report">
+        <h2 id="report">How to report a bug</h2>
+        <p>A precise report helps reproduce the issue quickly. Include these details in your request:</p>
+        <ol class="doc-list support-steps">
+          <li><span class="support-step-number">1</span><div><strong>Describe the result</strong><span>Write what happened and what you expected to happen.</span></div></li>
+          <li><span class="support-step-number">2</span><div><strong>Share where it happens</strong><span>Include the page URL or route, browser, operating system, and active light or dark mode.</span></div></li>
+          <li><span class="support-step-number">3</span><div><strong>Explain how to reproduce it</strong><span>List short, ordered steps that lead to the issue.</span></div></li>
+          <li><span class="support-step-number">4</span><div><strong>Attach diagnostic details</strong><span>Include relevant console or terminal errors and the results of typecheck and build.</span></div></li>
+          <li><span class="support-step-number">5</span><div><strong>Add visual context</strong><span>Include screenshots or a short recording when they help explain the issue.</span></div></li>
+        </ol>
+      </section>
+
+      <section class="doc-section" aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <div class="support-contact">
+          <div class="support-contact__copy">
+            <span class="support-contact__icon"><i class="ri-lifebuoy-line" aria-hidden="true"></i></span>
+            <div>
+              <h3>Need help with Orvex?</h3>
+              <p>Send the issue details, reproduction steps, and any helpful screenshots. We will review your request and get back to you as soon as possible.</p>
+            </div>
+          </div>
+          <a class="support-contact__link" href="mailto:invatric@gmail.com">Email support <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>Does Orvex include a production backend?</summary>
+          <p>Dashboard and application examples use demonstration data and local interactions. Connect your own API, storage, authentication, and authorization for production workflows.</p>
+        </details>
+        <details>
+          <summary>Can I open this documentation without Next.js?</summary>
+          <p>Yes. Open <code>documentation/index.html</code> directly. The documentation uses local HTML, CSS, JavaScript, fonts, and images.</p>
+        </details>
+        <details>
+          <summary>Do maps require an API key?</summary>
+          <p>Google Maps requires a browser API key for live examples. Vector maps use bundled geographic data. Leaflet uses configurable tiles; review the tile provider's policy for production use.</p>
+        </details>
+        <details>
+          <summary>Can I add or remove dashboard pages?</summary>
+          <p>Yes. Create or remove the relevant App Router route and feature code, then update <code>src/config/navigation.ts</code>. See <a href="customization.html#pages">adding a page</a>.</p>
+        </details>
+        <details>
+          <summary>How do I change the theme across the app?</summary>
+          <p>Use the shared theme tokens and preset configuration. The <a href="customization.html#theme">theme guide</a> explains the files involved and the layout preferences.</p>
+        </details>
+      </section>
+    </template>
+  </body>
+</html>
